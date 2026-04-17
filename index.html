@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Un Detalle Especial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="audio-pre-galeria" src="sound_first.introduce.mp3" preload="auto"></audio>
+    <audio id="audio-vortice-final" src="sound_end.finally.mp3" preload="auto"></audio>
+
+    <div id="capa-carga">
+        <div class="texto-carga-intro">Preparando algo para ti...</div>
+        <button class="boton-flujo-final" id="activador-carga" style="margin-top: 0;">Despertar</button>
+    </div>
+
+    <div id="particulas-fondo"></div>
+
+    <div id="universo-narrativo">
+
+        <div class="escena" id="escena-1">
+            <h1>¡Buenos días Sharon!</h1>
+        </div>
+
+        <div class="escena" id="escena-2">
+            <h1>¿Cómo amaneciste el día de hoy?</h1>
+            <div class="decoracion-linea"></div>
+            <p>Espero que este pequeño detalle ilumine tu despertar...</p>
+        </div>
+
+        <div class="escena" id="escena-3">
+            <p>A veces me quedo pensando en la gran suerte que tengo...</p>
+            <p>En cómo nuestra amistad cambio el color en mis días...</p>
+        </div>
+
+        <div class="escena" id="escena-4">
+            <p>Es curioso cómo las preocupaciones se desvanecen cuando platicamos...</p>
+            <p>Y cómo todo se vuelve más ligero y divertido...</p>
+            <div class="decoracion-linea"></div>
+        </div>
+
+        <div class="escena" id="escena-5">
+            <p>Me encanta cómo el tiempo se pasa volando cuando nos perdemos en una conversación...</p>
+            <p>O cómo siempre hay un motivo para reír a carcajadas...</p>
+        </div>
+
+        <div class="escena" id="escena-6">
+            <h1>Eres una persona increíble...</h1>
+            <p>Y quería capturar un pedacito de nuestra historia para ti...</p>
+        </div>
+
+        <div class="escena" id="escena-7">
+            <h1>Aquí vamos...</h1>
+            <div class="contenedor-galeria">
+                <div class="marco-foto rotate-1">
+                    <div class="foto-interior foto-vertical">
+                        <span class="marcador-imagen-texto">FOTO VERTICAL</span>
+                        <img src="imagen_1.png" alt="" onerror="this.style.display='none'">
+                    </div>
+                </div>
+            </div>
+            <p style="margin-top: 15px">Tu alegría contagia a cualquiera...</p>
+        </div>
+
+        <div class="escena" id="escena-8">
+            <div class="contenedor-galeria">
+                <div class="marco-foto rotate-2">
+                    <div class="foto-interior foto-horizontal">
+                        <span class="marcador-imagen-texto">FOTO HORIZONTAL</span>
+                        <img src="imagen_2.jpg" alt="" onerror="this.style.display='none'">
+                    </div>
+                </div>
+            </div>
+            <p style="margin-top: 15px">Y cada momento que compartimos fue un gran tesoro...</p>
+        </div>
+
+        <div class="escena" id="escena-9">
+            <p>No hay código ni estructura que pueda medir lo mucho que te apreciaba...</p>
+            <p>Pero sí puedo demostrarte que mi cariño de amigo es sincero...</p>
+        </div>
+
+        <div class="escena" id="escena-10">
+            <h1>Hay algo más...</h1>
+            <p>Algo que nunca se apaga, igual que las buenas amistades...</p>
+            <button class="boton-flujo-final" id="btn-descubrir">Déjalo fluir</button>
+        </div>
+
+    </div>
+
+    <div id="escena-infinita-canvas">
+        <canvas id="lienzo-vortice"></canvas>
+        <div class="texto-final-eterno">Siempre contarás con mi apoyo...</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
